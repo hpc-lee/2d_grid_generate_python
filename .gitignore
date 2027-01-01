@@ -1,0 +1,14 @@
+*.log
+*.png
+*.jpg
+*.svg
+*.so
+*.txt
+__pycache__/
+output/
+output_up/
+*.pyc
+*.pyd
+*.swp
+build/
+*.egg-info/

@@ -1,0 +1,28 @@
+{
+    "number_of_grid_points_x": 801,
+    "number_of_grid_points_z": 601,
+
+    "number_of_mpiprocs_x": 2,
+    "number_of_mpiprocs_z": 2,
+
+    "grid_check": 1,
+    "check_orth": 1,
+    "check_jac": 1,
+    "check_ratio": 1,
+    "check_step_xi": 1,
+    "check_step_zt": 1,
+    "check_smooth_xi": 1,
+    "check_smooth_zt": 1,
+
+    "geometry_input_file": "elliptic/prep_grid_bdry/data_file_2d.txt",
+    "grid_export_dir": "elliptic/output",
+
+    "method": {
+        "higenstock": {
+            "coef": [20, 20, 20, 20],
+            "weight": [0.0, 1.0],
+            "iter_err": 1E-2,
+            "max_iter": 5E3
+        }
+    }
+}

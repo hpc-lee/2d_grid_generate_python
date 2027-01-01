@@ -1,0 +1,36 @@
+{
+    "input_grid_number": 2,
+
+    "input_grid_info_0": {
+        "number_of_grid_points": [5001, 3001],
+        "number_of_mpiprocs_in": [1, 1],
+        "grid_import_dir": "parabolic/output",
+        "flag_stretch": 0,
+        "stretch_direction": "z",
+        "stretch_file": "grid_post_process/arc_len_file1.txt"
+    },
+
+    "input_grid_info_1": {
+        "number_of_grid_points": [5001, 3001],
+        "number_of_mpiprocs_in": [1, 1],
+        "grid_import_dir": "hyperbolic/output_up",
+        "flag_stretch": 0,
+        "stretch_direction": "z",
+        "stretch_file": "grid_post_process/arc_len_file2.txt"
+    },
+
+    "merge_direction": "z",
+    "flag_sample": 0,
+    "sample_factor": [1, 2],
+    "flag_swap_xz": 1,
+    "grid_export_dir": "grid_post_process/output",
+
+    "grid_check": 1,
+    "check_orth": 1,
+    "check_jac": 1,
+    "check_ratio": 1,
+    "check_step_xi": 1,
+    "check_step_zt": 1,
+    "check_smooth_xi": 1,
+    "check_smooth_zt": 1
+}

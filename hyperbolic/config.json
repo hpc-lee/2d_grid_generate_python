@@ -1,0 +1,21 @@
+{
+    "number_of_grid_points_x": 5001,
+    "number_of_grid_points_z": 3001,
+
+    "grid_check": 1,
+    "check_orth": 1,
+    "check_jac": 1,
+    "check_ratio": 1,
+    "check_step_xi": 1,
+    "check_step_zt": 1,
+    "check_smooth_xi": 1,
+    "check_smooth_zt": 1,
+
+    "geometry_input_file": "hyperbolic/prep_grid_bdry/data_file_2d.txt",
+    "step_input_file": "hyperbolic/prep_grid_bdry/step_file_2d.txt",
+    "grid_export_dir": "hyperbolic/output_up",
+
+    "flag_stretch": 0,
+    "coef": 500,
+    "t2b": 1
+}
